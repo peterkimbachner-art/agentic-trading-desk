@@ -277,7 +277,7 @@ install -m 755 hooks/mandate-order-guard.sh ~/.claude/hooks/mandate-order-guard.
   "hooks": {
     "PreToolUse": [
       {
-        "matcher": "mcp__.*Robinhood__place_equity_order",
+        "matcher": "mcp__.*[Rr]obinhood__place_equity_order",
         "hooks": [
           { "type": "command", "command": "bash \"$HOME\"/.claude/hooks/mandate-order-guard.sh || { echo 'MANDATE BLOCK: the order guard failed to run (missing or crashed); failing closed.' >&2; exit 2; }", "timeout": 10 }
         ]
