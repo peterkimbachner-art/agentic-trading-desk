@@ -28,7 +28,7 @@
 # time_in_force=gfd is the backstop — it expires rather than filling into an
 # open nobody evaluated.
 #
-# Install: PreToolUse hook, matcher "mcp__.*Robinhood__place_equity_order"
+# Install: PreToolUse hook, matcher "mcp__.*[Rr]obinhood__place_equity_order"
 # (regex: the server prefix differs between installs, e.g. mcp__Robinhood__ vs
 # mcp__claude_ai_Robinhood__). See README "Enforcing the Mandate" for where to
 # register it; scripts/session-setup.sh installs jq and smoke-tests the guard.
